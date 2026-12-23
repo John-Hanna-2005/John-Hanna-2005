@@ -15,4 +15,4 @@ I'm a computer science student at NJIT in the combined B.S./M.S. program, with a
 - **Security:** web security (XSS, CSRF, clickjacking), TLS/PKI, access control
 - **Web:** React, Node.js, Express, REST APIs, MySQL
 
-[LinkedIn](https://www.linkedin.com/in/johnhanna)
+[LinkedIn](https://www.linkedin.com/in/john-hanna-12a90b351/)
